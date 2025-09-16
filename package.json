@@ -8,5 +8,8 @@
     "start": "node index.js"
   },
   "author": "Rail Shaykhlislamov",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
 }
