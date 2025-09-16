@@ -6,6 +6,11 @@ app.get('/', (req, res) => {
   res.send('<h1>Main Page</h1>');
 });
 
+app.get('/about', (req, res) => {
+  res.send('<h1>About</h1>');
+});
+
+
 app.listen(port, () => {
   console.log(`App listening at http://localhost:${port}`);
 });
